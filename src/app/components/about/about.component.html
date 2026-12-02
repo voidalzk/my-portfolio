@@ -1,8 +1,10 @@
 <section id="sobre" class="about section" aria-labelledby="about-title">
   <div class="container about-layout">
     <h2 id="about-title" class="section-heading">{{ language.isEnglish() ? 'About' : 'Sobre' }}</h2>
-    <p>{{ language.isEnglish()
+    <div><p>{{ language.isEnglish()
       ? 'Systems Analysis and Development graduate from UFPR. I work with Vue.js and React on the frontend, and Java/Spring Boot and Node.js on the backend. My experience includes REST APIs, messaging, workers, Python automation, SQL, ETL/ELT pipelines and integrations with LLMs and RAG.'
       : 'Formado em Análise e Desenvolvimento de Sistemas pela UFPR. Trabalho com Vue.js e React no frontend e Java/Spring Boot e Node.js no backend. Tenho experiência com APIs REST, mensageria, workers, automações em Python, SQL, processos ETL/ELT e integrações com LLMs e RAG.' }}</p>
+      <p>{{ language.isEnglish() ? 'For my capstone project I used Cloud Run and Vertex AI. In personal projects I have worked with EC2, S3 and Lightsail on AWS.' : 'No TCC, usei Cloud Run e Vertex AI. Em projetos pessoais, trabalhei com EC2, S3 e Lightsail na AWS.' }}</p>
+    </div>
   </div>
 </section>

@@ -30,8 +30,9 @@ export class SkillsComponent {
   readonly groups = [
     { pt: 'Linguagens', en: 'Languages', skills: 'Go · C# · Python · PHP · TypeScript · Java' },
     { pt: 'Desenvolvimento', en: 'Development', skills: 'Vue.js · .NET · Node.js · React · Spring Boot · React Native' },
-    { pt: 'Dados e IA', en: 'Data and AI', skills: 'PostgreSQL · MySQL · ETL / ELT · Power BI · LLMs · RAG' },
+    { pt: 'Dados e IA', en: 'Data and AI', skills: 'Pandas · ETL / ELT · Power BI · OpenAI · Gemini · RAG' },
+    { pt: 'Bancos de dados', en: 'Databases', skills: 'SQL Server · PostgreSQL · MySQL · DB2 · MongoDB · Redis · Firebase' },
     { pt: 'Integrações', en: 'Integrations', skills: 'APIs REST · Workers · RCS · WABA' },
-    { pt: 'Ferramentas', en: 'Tools', skills: 'Git · Docker · Kubernetes · SUSE Linux · Google Cloud' },
+    { pt: 'Ferramentas', en: 'Tools', skills: 'GitLab CI/CD · GitHub Actions · Docker · Kubernetes · Ubuntu · SUSE Linux' },
   ];
 }
